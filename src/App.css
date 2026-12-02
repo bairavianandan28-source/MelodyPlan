@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: linear-gradient(135deg, #fff0f6, #f1eaff, #e7f8f0);
+  color: #51415f;
+}
+
+button, input {
+  font: inherit;
+}
+
+.app {
+  max-width: 950px;
+  margin: auto;
+  padding: 24px;
+}
+
+.hero {
+  text-align: center;
+  padding: 35px 20px;
+  border-radius: 28px;
+  background: linear-gradient(120deg, #e8d9ff, #ffdce9, #d9f5e8);
+  box-shadow: 0 8px 25px #9276a522;
+}
+
+.brand {
+  font-size: 38px;
+  font-weight: 900;
+  color: #7953a3;
+}
+
+.hero p {
+  color: #785e8b;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 25px;
+}
+
+button {
+  border: 0;
+  border-radius: 30px;
+  padding: 12px 18px;
+  background: #ffffffbb;
+  color: #76548d;
+  cursor: pointer;
+}
+
+button.selected {
+  background: #805da9;
+  color: white;
+}
+
+.panel {
+  background: #ffffffd9;
+  margin-top: 25px;
+  padding: 28px;
+  border-radius: 25px;
+  box-shadow: 0 8px 30px #76548d18;
+}
+
+h1 {
+  color: #7953a3;
+}
+
+h2 {
+  color: #a36eaa;
+}
+
+.task {
+  background: #eee5ff;
+  border-radius: 18px;
+  padding: 20px;
+  margin: 15px 0;
+  display: grid;
+  gap: 12px;
+}
+
+.task.pink {
+  background: #ffe7f0;
+}
+
+.task.green {
+  background: #e1f6eb;
+}
+
+.task b {
+  color: #9165ae;
+}
+
+.task strong {
+  font-size: 19px;
+}
+
+.task label {
+  font-size: 14px;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #a477c9;
+  vertical-align: middle;
+}
+
+.note {
+  color: #9579a5;
+  font-style: italic;
+}
+
+.day {
+  background: #faf5ff;
+  border: 1px solid #eee2f8;
+  border-radius: 18px;
+  padding: 18px;
+  margin: 15px 0;
+}
+
+.day h3 {
+  color: #9163ad;
+  font-size: 20px;
+}
+
+.day label {
+  display: block;
+  margin: 13px 0;
+  font-size: 14px;
+}
+
+.day input:not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #e2d2ee;
+  border-radius: 12px;
+  background: white;
+  color: #51415f;
+}
+
+.status {
+  color: #9b77ad;
+}
+
+.progress {
+  background: #eee4f5;
+  height: 15px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.progress div {
+  background: linear-gradient(90deg, #c6a6f3, #f3a9ca, #a8dfbf);
+  height: 100%;
+  transition: width .3s;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #9279a4;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 12px;
+  }
+
+  .brand {
+    font-size: 30px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  nav button {
+    padding: 10px 13px;
+  }
+}
